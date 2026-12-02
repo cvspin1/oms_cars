@@ -1,0 +1,14 @@
+OMS CARS - site web
+
+DÉPLOIEMENT SUR GITHUB PAGES (gratuit)
+1. Créez un dépôt public sur github.com (par exemple "oms").
+2. Décompressez ce ZIP, puis glissez index.html, le dossier images et .nojekyll dans le dépôt (Add file > Upload files) et validez (Commit changes).
+3. Settings > Pages > Source : "Deploy from a branch" > Branch "main" / dossier "/ (root)" > Save.
+4. Après 1 à 2 minutes le site est en ligne sur https://VOTRE-NOM.github.io/oms/
+   (Le fichier oms-standalone.html contient déjà toutes les photos : il s'ouvre directement avec un double-clic.)
+
+MODIFIER LE SITE
+Ouvrez index.html dans un éditeur de texte et modifiez le bloc "const C" en haut du script :
+- numéro WhatsApp (format international sans +), lien Google Maps, lieux de prise en charge,
+- voitures (nom, prix par jour, price10 = prix par jour dès 10 jours, places, boîte, carburant, image).
+Prix indicatifs : confirmer les vrais tarifs avec l'agence. Sans prix, le site affiche "Sur demande".

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OMS CARS — Location de voiture à Marrakech</title>
+<meta name="description" content="OMS CARS : location de voiture à Marrakech (Aéroport Menara). Roulez avec style et confort. Réservation sur WhatsApp.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Playfair+Display:wght@600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f5e9d6;--paper:#fffaf0;--terra:#b8481f;--gold:#c9962b;--ink:#2a1a10;--mut:#7a6552;--line:#e6d4b4;--ac:var(--terra);--ring:rgba(184,72,31,.2);--flash:rgba(201,150,43,.8);--sumbg:#f8ecd6;--fbg:#fffdf7;--wa:#25D366;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:16px/1.65 Outfit,system-ui,sans-serif;color:var(--ink);background:var(--sand);overflow-x:hidden}
+h1,h2,h3,.sf{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.05}
+h2{font-size:clamp(1.9rem,4.6vw,3.2rem);margin:0 0 .6rem}
+a{color:inherit}:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.top{position:fixed;top:0;inset-inline:0;z-index:50;display:flex;align-items:center;gap:1rem;padding:.55rem clamp(1rem,4vw,3rem);transition:.3s}.top.sc{background:rgba(245,233,214,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.6rem;margin-inline-end:auto;text-decoration:none;font:700 1.15rem 'Playfair Display',serif;letter-spacing:.08em;direction:ltr}.brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}.brand b{color:var(--terra)}
+.top nav{display:none;gap:1.6rem;font-weight:600;font-size:.9rem}.top nav a{text-decoration:none;color:var(--mut)}.top nav a:hover{color:var(--terra)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--paper)}.lang button{border:0;background:none;color:var(--mut);padding:.3rem .75rem;font:700 .74rem Outfit;cursor:pointer}.lang button[aria-pressed=true]{background:var(--ink);color:var(--sand)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:.85rem 1.6rem;font:700 .92rem Outfit;background:var(--terra);color:#fff;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}.btn:hover{transform:translateY(-2px);background:#9b3a16}.btn.g{background:var(--gold);color:var(--ink)}.btn.g:hover{background:#dba935}.btn.o{background:transparent;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.btn.o:hover{background:var(--ink);color:var(--sand)}.btn.w{background:var(--wa);color:#06210F}
+/* hero: arch + rising sun */
+.hero{position:relative;min-height:100svh;display:grid;gap:2rem;align-items:center;padding:6rem clamp(1.2rem,5vw,4rem) 3rem;overflow:hidden;max-width:1300px;margin:0 auto}
+.hero::before{content:"";position:absolute;inset-inline-end:-12%;top:-10%;width:60vmin;height:60vmin;background:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c9962b%22%20stroke-width%3D%221.4%22%3E%3Crect%20x%3D%2222%22%20y%3D%2222%22%20width%3D%2256%22%20height%3D%2256%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2222%22%20width%3D%2256%22%20height%3D%2256%22%20transform%3D%22rotate%2845%2050%2050%29%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2211%22/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.6;animation:spin 80s linear infinite}
+.hero::after{content:"";position:absolute;inset-inline-start:-14%;bottom:-18%;width:70vmin;height:70vmin;background:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c9962b%22%20stroke-width%3D%221.4%22%3E%3Crect%20x%3D%2222%22%20y%3D%2222%22%20width%3D%2256%22%20height%3D%2256%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2222%22%20width%3D%2256%22%20height%3D%2256%22%20transform%3D%22rotate%2845%2050%2050%29%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2211%22/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.35;animation:spin 110s linear infinite reverse}
+.hero>*{position:relative;z-index:1}
+.eyebrow{margin:0 0 1rem;font:700 .78rem Outfit;letter-spacing:.3em;text-transform:uppercase;color:var(--terra)}
+.hero h1{font-size:clamp(2.6rem,7vw,5.6rem);margin:0}.hero h1 em{display:block;color:var(--terra)}
+.lead{max-width:30em;margin:1.2rem 0 1.8rem;color:var(--mut)}.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.rs{animation:rise .9s both}.rs:nth-child(2){animation-delay:.12s}.rs:nth-child(3){animation-delay:.24s}.rs:nth-child(4){animation-delay:.36s}
+.arch{position:relative;width:min(420px,84%);aspect-ratio:3/4;border-radius:999px 999px 28px 28px;border:6px solid var(--gold);overflow:hidden;justify-self:center;background:linear-gradient(180deg,#ffd9a3 0%,#ffb27a 45%,#e8794a 100%);box-shadow:0 30px 60px -30px rgba(120,50,20,.7)}
+.sun{position:absolute;inset-inline:0;margin:auto;bottom:-6%;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d6 0 38%,#ffd36b 39% 62%,rgba(255,211,107,0) 63%);animation:sunrise 3.2s .3s cubic-bezier(.2,.9,.3,1) both}
+.rays{position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 50% 78%,rgba(255,255,255,.28) 0 5deg,transparent 5deg 15deg);animation:spin 40s linear infinite}
+.arch img{position:absolute;left:50%;bottom:7%;width:128%;translate:-50% 0;mix-blend-mode:multiply;animation:glide 1.6s .6s cubic-bezier(.2,.9,.2,1) both}
+.arch .gnd{position:absolute;inset-inline:0;bottom:0;height:9%;background:#2a1a10}
+.scrollh{position:absolute;bottom:1rem;inset-inline:0;text-align:center;font:700 .7rem Outfit;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes sunrise{from{transform:translateY(80%)}to{transform:translateY(-26%)}}
+@keyframes glide{from{opacity:0;transform:translateX(60%) scale(.9)}to{opacity:1;transform:none}}
+/* stacking cards */
+.wrap{max-width:1150px;margin:0 auto;padding:clamp(3rem,7vw,5rem) clamp(1.2rem,4vw,3rem)}
+.stack{margin-top:2rem}
+.sc2{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:clamp(1.2rem,3vw,2.4rem);display:grid;gap:1.4rem;align-items:center;margin-bottom:1.6rem;box-shadow:0 -12px 30px -20px rgba(42,26,16,.55)}
+.sc2 .no{font:700 clamp(4rem,9vw,7rem) 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1.5px var(--k,var(--gold));line-height:.9;direction:ltr}
+.sc2 h3{font-size:clamp(1.8rem,3.6vw,2.8rem);margin:.2rem 0 .6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.tags span{border:1px solid var(--line);border-radius:999px;padding:.05rem .8rem;font-size:.82rem;color:var(--mut)}
+.pr{font:700 1.4rem 'Playfair Display',serif;color:var(--terra);margin:0 0 1.2rem}.pr small{font:500 .8rem Outfit;color:var(--mut)}
+.frame{position:relative;border-radius:999px 999px 24px 24px;border:5px solid var(--k,var(--gold));background:linear-gradient(180deg,#fff,#f3e6cf);display:grid;place-items:end center;aspect-ratio:4/3;overflow:hidden;padding-top:12%}
+.frame img{width:92%;mix-blend-mode:multiply;transition:transform .6s}.sc2:hover .frame img{transform:scale(1.06)}
+/* form + contact */
+#book{max-width:none;background:var(--ink)}
+.bk{max-width:660px;margin:0 auto;background:var(--paper);border-radius:28px;padding:clamp(1.2rem,4vw,2.2rem)}.bk h2{margin:0}
+.cinfo{display:grid;gap:.5rem;font-weight:600}.cinfo a{text-decoration:none;border-bottom:2px solid var(--gold)}.cinfo a:hover{color:var(--terra)}
+.foot{padding:1.4rem 1rem 6.5rem;text-align:center;font-size:.85rem;color:var(--mut)}
+.fab{position:fixed;inset-inline-end:1.1rem;bottom:1.1rem;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.5)}.fab svg{width:30px;height:30px;fill:#fff}
+.rv{opacity:0;transform:translateY(28px)}.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .7s}
+[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .pr,[dir=rtl] .sf{font-family:Tajawal,'Segoe UI',Tahoma,sans-serif}[dir=rtl] .eyebrow,[dir=rtl] .scrollh{letter-spacing:0}
+@media(min-width:900px){.top nav{display:flex}.hero{grid-template-columns:1.1fr .9fr}.sc2{position:sticky;top:calc(84px + var(--i)*18px);grid-template-columns:1fr 1.1fr;min-height:360px}.sc2:nth-child(even) .frame{order:-1}.cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}}
+@media(max-width:899px){.hero{padding-top:6.5rem}.arch{width:min(340px,78%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.sc2{position:relative!important}}
+
+.bk{display:grid;gap:1rem}
+.bk.flash{animation:flashf 1.6s ease-out}
+@keyframes flashf{0%{box-shadow:0 0 0 0 var(--flash,rgba(200,60,20,.7))}100%{box-shadow:0 0 0 26px rgba(0,0,0,0)}}
+label.f{display:grid;gap:.3rem;font-weight:700;font-size:.82rem}
+.bk select,.bk input{width:100%;padding:.8rem .9rem;font:600 1rem inherit;font-family:inherit;border:1px solid var(--line);border-radius:12px;background:var(--fbg,#fff);color:var(--ink)}
+.bk select:focus,.bk input:focus{border-color:var(--ac);outline:none;box-shadow:0 0 0 3px var(--ring,rgba(0,0,0,.12))}
+.two{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+.sum{margin:0;border-radius:14px;padding:1rem 1.1rem;display:grid;gap:.4rem;background:var(--sumbg,rgba(0,0,0,.05))}
+.sum div{display:flex;justify-content:space-between;gap:1rem}.sum dd{margin:0;font-weight:700}
+.sum .tot2{border-top:1px solid var(--line);padding-top:.6rem;align-items:baseline}.sum .tot2 dd{font-size:1.7rem;color:var(--ac)}
+.err{color:#c62828;margin:0;font-weight:700;min-height:1.2em}.small{margin:0;font-size:.8rem;opacity:.7}.fsub{margin:0;opacity:.75}
+.fbtn{border:0;border-radius:12px;padding:1rem;font:800 1rem inherit;font-family:inherit;background:#25D366;color:#06210F;cursor:pointer;transition:transform .15s,background .15s}.fbtn:hover{background:#3fe37c;transform:translateY(-2px)}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#hero"><img src="images/logo.png" alt="" onerror="this.remove()"><span>OMS <b>CARS</b></span></a>
+  <nav><a href="#fleet" data-t="nav_fleet"></a><a href="#form" data-go data-t="nav_book"></a><a href="#contact" data-t="nav_contact"></a></nav>
+  <div class="lang" id="lang" role="group" aria-label="Langue"></div>
+  <a class="btn w" href="https://wa.me/212630875860" target="_blank" rel="noopener" style="padding:.55rem 1.1rem">WhatsApp</a>
+</header>
+<main>
+  <section class="hero" id="hero">
+    <div>
+      <p class="eyebrow rs" data-t="eyebrow"></p>
+      <h1 class="rs"><span data-t="h1a"></span><em data-t="h1b"></em></h1>
+      <p class="lead rs" data-t="lead"></p>
+      <div class="cta rs"><a class="btn" href="#form" data-go data-t="book"></a><a class="btn o" href="#fleet" data-t="cta_fleet"></a></div>
+    </div>
+    <div class="arch" aria-hidden="true"><div class="rays"></div><div class="sun"></div><img src="images/rangerover.png" alt=""><div class="gnd"></div></div>
+    <div class="scrollh" data-t="scroll"></div>
+  </section>
+
+  <section id="fleet" class="wrap">
+    <h2 class="rv" data-t="fleet_t"></h2><p style="color:var(--mut);margin:0" data-t="fleet_p"></p>
+    <div class="stack" id="stack"></div>
+  </section>
+
+  <section id="book" class="wrap"><div class="bk rv"><form id="form" class="bk2" novalidate>
+      <h2 data-t="book_t"></h2><p class="fsub" data-t="book_p"></p>
+      <label class="f"><span data-t="f_name"></span><input id="name" autocomplete="name"></label>
+      <label class="f"><span data-t="f_phone"></span><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+212 6…"></label>
+      <label class="f"><span data-t="f_loc"></span><select id="loc"></select></label>
+      <label class="f"><span data-t="f_car"></span><select id="car"></select></label>
+      <div class="two"><label class="f"><span data-t="f_from"></span><input id="from" type="date"></label><label class="f"><span data-t="f_to"></span><input id="to" type="date"></label></div>
+      <dl class="sum" aria-live="polite"><div><dt data-t="f_days"></dt><dd id="sDays">—</dd></div><div class="tot2"><dt data-t="total"></dt><dd id="sTot">—</dd></div></dl>
+      <p class="err" id="err" role="alert"></p>
+      <button class="fbtn" type="submit" data-t="send"></button>
+      <p class="small" data-t="note"></p>
+    </form></div></section>
+
+  <section id="contact" class="wrap"><h2 class="rv" data-t="loc_t"></h2><div class="cinfo rv" id="cinfo"></div></section>
+</main>
+<footer class="foot">© 2026 OMS CARS — <span data-t="rights"></span></footer>
+<a class="fab" href="https://wa.me/212630875860" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8A13 13 0 0 0 16 29c7.2 0 13-5.8 13-13S23.200 3 16 3zm0 23.700c-2 0-3.900-.6-5.600-1.600l-.4-.2-4 1 1.100-3.900-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.2-.8 1-1 1.200-.4.200-.7.100c-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200s0-.5.100-.7l.5-.5c.1-.2.200-.3.300-.5s0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.400 1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300.7.300 1.200.5 1.600.6.700.2 1.300.2 1.800.1.500-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+<script>
+/* ============ CONFIG — modifiez ici numéro, lieux, voitures et PRIX ============ */
+const C = {
+  wa: '212630875860',            // format international sans +
+  map: 'https://www.google.com/maps/place/OMS+CARS+RENTAL+-+Location+de+voiture+Marrakech+A%C3%A9roport+Menara/@31.6307438,-8.0722242,13z/data=!4m10!1m2!2m1!1slocation+voiture+marrakech!3m6!1s0xdafefa956166cf5:0xf0c99c9b15d24dd8!8m2!3d31.6019999!4d-7.9660543!15sChpsb2NhdGlvbiB2b2l0dXJlIG1hcnJha2VjaJIBEWNhcl9yZW50YWxfYWdlbmN54AEA!16s%2Fg%2F11_0bcpdqc',
+  // ⚠ Prix à confirmer avec le propriétaire. price:null = « Sur demande ». Exemple : price: 600, price10: 500 (tarif/jour dès 10 jours)
+  picks: [
+    { id:'rak', fr:'Marrakech (agence)', en:'Marrakech (agency)', ar:'مراكش (الوكالة)' },
+    { id:'ap', fr:'Aéroport Marrakech-Menara', en:'Marrakech-Menara Airport', ar:'مطار مراكش المنارة' },
+    { id:'ot', fr:'Autre ville / adresse (livraison)', en:'Other city / address (delivery)', ar:'مدينة / عنوان آخر (توصيل)' }
+  ],
+  cars: [
+    { id:'rrs', name:'Range Rover Sport', lab:'lux', price:null, price10:null, seats:5, img:'images/rangerover.png' },
+    { id:'cayenne', name:'Porsche Cayenne S', lab:'lux', price:null, price10:null, seats:5, img:'images/cayenne-s.png' },
+    { id:'touareg', name:'Volkswagen Touareg', lab:'suvp', price:null, price10:null, seats:5, img:'images/touareg.png' },
+    { id:'leon', name:'Cupra Leon', lab:'sport', price:null, price10:null, seats:5, img:'images/leon-cupra.png' },
+    { id:'golf', name:'Volkswagen Golf R-Line', lab:'sport', price:null, price10:null, seats:5, img:'images/golf-rline.png' },
+    { id:'a3', name:'Audi A3', lab:'prem', price:null, price10:null, seats:5, img:'images/audi-a3.png' },
+    { id:'clio5', name:'Renault Clio 5', lab:'city', price:null, price10:null, seats:5, img:'images/clio.jpg' },
+    { id:'sandero', name:'Dacia Sandero', lab:'eco', price:null, price10:null, seats:5, img:'images/sandero.png' }
+  ]
+};
+const T = {
+ "fr": {
+  "f_name": "Nom complet",
+  "f_phone": "WhatsApp / Téléphone",
+  "f_loc": "Lieu de prise en charge",
+  "f_car": "Véhicule",
+  "f_from": "Date de départ",
+  "f_to": "Date de retour",
+  "f_days": "Durée",
+  "dn": "{n} jour(s)",
+  "total": "Total estimé",
+  "demand": "Sur demande",
+  "send": "Envoyer ma demande sur WhatsApp",
+  "e_info": "Indiquez votre nom et votre numéro.",
+  "e_ret": "La date de retour doit être après la date de départ.",
+  "note": "Estimation. Le prix final et les frais de livraison éventuels sont confirmés sur WhatsApp.",
+  "w_car": "Véhicule",
+  "w_pick": "Prise en charge",
+  "w_start": "Départ",
+  "w_to": "Retour",
+  "w_total": "Total estimé",
+  "w_client": "Client",
+  "w_tel": "Tél",
+  "w_ok": "Merci de confirmer la disponibilité.",
+  "book": "Réserver",
+  "w_hi": "Bonjour OMS CARS, je souhaite réserver :",
+  "cur": "DH",
+  "nav_fleet": "Voitures",
+  "nav_book": "Réserver",
+  "nav_contact": "Contact",
+  "eyebrow": "Marrakech · Location de voiture",
+  "h1a": "Roulez avec",
+  "h1b": "style & confort",
+  "lead": "Large choix de véhicules à Marrakech. Choisissez votre voiture, remplissez le formulaire et envoyez votre demande sur WhatsApp.",
+  "cta_fleet": "Découvrir les voitures",
+  "fleet_t": "Large choix de véhicules",
+  "fleet_p": "Faites défiler : chaque voiture se pose sur la précédente.",
+  "lab_lux": "Luxe · SUV",
+  "lab_suvp": "SUV premium",
+  "lab_sport": "Sportive",
+  "lab_prem": "Premium",
+  "lab_city": "Citadine",
+  "lab_eco": "Économique",
+  "seats": "{n} places",
+  "per": "/ jour",
+  "book_t": "Réservation",
+  "book_p": "Remplissez vos informations, puis envoyez votre demande prête sur WhatsApp.",
+  "loc_t": "Contact",
+  "loc_p": "Marrakech, Maroc — Aéroport Menara.",
+  "map": "Google Maps",
+  "rights": "Tous droits réservés.",
+  "scroll": "Défiler"
+ },
+ "en": {
+  "f_name": "Full name",
+  "f_phone": "WhatsApp / Phone",
+  "f_loc": "Pickup location",
+  "f_car": "Vehicle",
+  "f_from": "Start date",
+  "f_to": "Return date",
+  "f_days": "Duration",
+  "dn": "{n} day(s)",
+  "total": "Estimated total",
+  "demand": "On request",
+  "send": "Send my request on WhatsApp",
+  "e_info": "Please enter your name and number.",
+  "e_ret": "Return date must be after the start date.",
+  "note": "Estimate. The final price and any delivery fee are confirmed on WhatsApp.",
+  "w_car": "Vehicle",
+  "w_pick": "Pickup",
+  "w_start": "Start",
+  "w_to": "Return",
+  "w_total": "Estimated total",
+  "w_client": "Client",
+  "w_tel": "Tel",
+  "w_ok": "Please confirm availability.",
+  "book": "Book",
+  "w_hi": "Hello OMS CARS, I would like to book:",
+  "cur": "MAD",
+  "nav_fleet": "Cars",
+  "nav_book": "Book",
+  "nav_contact": "Contact",
+  "eyebrow": "Marrakech · Car rental",
+  "h1a": "Drive with",
+  "h1b": "style & comfort",
+  "lead": "A wide choice of vehicles in Marrakech. Pick your car, fill in the form and send your request on WhatsApp.",
+  "cta_fleet": "Discover the cars",
+  "fleet_t": "A wide choice of vehicles",
+  "fleet_p": "Scroll: each car lands on top of the previous one.",
+  "lab_lux": "Luxury · SUV",
+  "lab_suvp": "Premium SUV",
+  "lab_sport": "Sport",
+  "lab_prem": "Premium",
+  "lab_city": "City car",
+  "lab_eco": "Economy",
+  "seats": "{n} seats",
+  "per": "/ day",
+  "book_t": "Booking",
+  "book_p": "Fill in your details, then send your ready-made request on WhatsApp.",
+  "loc_t": "Contact",
+  "loc_p": "Marrakech, Morocco — Menara Airport.",
+  "map": "Google Maps",
+  "rights": "All rights reserved.",
+  "scroll": "Scroll"
+ },
+ "ar": {
+  "f_name": "الاسم الكامل",
+  "f_phone": "واتساب / الهاتف",
+  "f_loc": "مكان الاستلام",
+  "f_car": "السيارة",
+  "f_from": "تاريخ البداية",
+  "f_to": "تاريخ الإرجاع",
+  "f_days": "المدة",
+  "dn": "{n} يوم",
+  "total": "المجموع التقريبي",
+  "demand": "عند الطلب",
+  "send": "أرسل طلبي عبر واتساب",
+  "e_info": "أدخل اسمك ورقم هاتفك.",
+  "e_ret": "يجب أن يكون تاريخ الإرجاع بعد تاريخ البداية.",
+  "note": "تقدير تقريبي. السعر النهائي ورسوم التوصيل (إن وُجدت) يتم تأكيدها عبر واتساب.",
+  "w_car": "السيارة",
+  "w_pick": "الاستلام",
+  "w_start": "البداية",
+  "w_to": "الإرجاع",
+  "w_total": "المجموع التقريبي",
+  "w_client": "الزبون",
+  "w_tel": "الهاتف",
+  "w_ok": "المرجو تأكيد التوفر.",
+  "book": "احجز",
+  "w_hi": "مرحباً OMS CARS، أرغب في حجز:",
+  "cur": "درهم",
+  "nav_fleet": "السيارات",
+  "nav_book": "احجز",
+  "nav_contact": "اتصل بنا",
+  "eyebrow": "مراكش · كراء السيارات",
+  "h1a": "سُق بـ",
+  "h1b": "أناقة وراحة",
+  "lead": "تشكيلة واسعة من السيارات بمراكش. اختر سيارتك، املأ النموذج وأرسل طلبك عبر واتساب.",
+  "cta_fleet": "اكتشف السيارات",
+  "fleet_t": "تشكيلة واسعة من السيارات",
+  "fleet_p": "مرّر: كل سيارة تحط فوق التي قبلها.",
+  "lab_lux": "فخامة · SUV",
+  "lab_suvp": "SUV فاخرة",
+  "lab_sport": "رياضية",
+  "lab_prem": "فاخرة",
+  "lab_city": "سيارة مدينة",
+  "lab_eco": "اقتصادية",
+  "seats": "{n} مقاعد",
+  "per": "/ اليوم",
+  "book_t": "الحجز",
+  "book_p": "املأ معلوماتك ثم أرسل طلبك الجاهز عبر واتساب.",
+  "loc_t": "اتصل بنا",
+  "loc_p": "مراكش، المغرب — مطار المنارة.",
+  "map": "خرائط جوجل",
+  "rights": "جميع الحقوق محفوظة.",
+  "scroll": "مرّر"
+ }
+};
+
+/* ============ LOGIC ============ */
+const $ = s => document.querySelector(s);
+let lang = 'fr';
+const t = (k, p = {}) => String(T[lang][k] ?? k).replace(/\{(\w+)\}/g, (_, x) => p[x] ?? '');
+
+/* ===== RESERVATION FLOW ===== */
+const rate = (c, n) => (c.price10 && n >= 10) ? c.price10 : c.price;     // price10 = tarif/jour dès 10 jours (optionnel)
+const carOf = id => C.cars.find(c => c.id === id);
+const nDays = () => { const a = new Date($('#from').value), b = new Date($('#to').value); return isNaN(a) || isNaN(b) ? 0 : Math.round((b - a) / 864e5); };
+const fmt = n => n.toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-US');
+const money = n => fmt(n) + ' ' + t('cur');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const today = new Date().toISOString().split('T')[0];
+function fillSelects() {
+  const kc = $('#car').value, kl = $('#loc').value;
+  $('#car').innerHTML = C.cars.map(c => `<option value="${c.id}">${c.name}</option>`).join(''); if (kc) $('#car').value = kc;
+  $('#loc').innerHTML = C.picks.map(p => `<option value="${p.id}">${p[lang]}</option>`).join(''); if (kl) $('#loc').value = kl;
+}
+function upd() {
+  const n = nDays(), c = carOf($('#car').value);
+  $('#sDays').textContent = n > 0 ? t('dn', { n }) : '—';
+  $('#sTot').textContent = n > 0 && c ? (c.price ? money(rate(c, n) * n) : t('demand')) : '—';
+}
+function goForm() { const f = $('#form'); f.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); f.classList.remove('flash'); void f.offsetWidth; f.classList.add('flash'); }
+function flowClick(e) {
+  const p = e.target.closest('[data-pick]'), g = e.target.closest('[data-go]');
+  if (p) { e.preventDefault(); $('#car').value = p.dataset.pick; upd(); goForm(); }
+  else if (g) { e.preventDefault(); goForm(); }
+}
+function bindForm() {
+  $('#from').min = $('#to').min = today;
+  $('#from').addEventListener('change', () => { if ($('#to').value && $('#to').value <= $('#from').value) $('#to').value = ''; $('#to').min = $('#from').value || today; $('#err').textContent = ''; upd(); });
+  ['#to', '#car', '#loc'].forEach(s => $(s).addEventListener('change', () => { $('#err').textContent = ''; upd(); }));
+  document.addEventListener('click', flowClick);
+  $('#form').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = $('#name').value.trim(), tel = $('#phone').value.trim(), n = nDays(), err = $('#err');
+    if (!name || !tel) { err.textContent = t('e_info'); return; }
+    if (n <= 0) { err.textContent = t('e_ret'); return; }
+    const c = carOf($('#car').value), d = v => new Date(v).toLocaleDateString(lang === 'en' ? 'en-GB' : 'fr-FR');
+    const tot = c.price ? money(rate(c, n) * n) : t('demand');
+    const msg = [t('w_hi'), `• ${t('w_car')}: ${c.name}`, `• ${t('w_pick')}: ${$('#loc').selectedOptions[0].textContent}`, `• ${t('w_start')}: ${d($('#from').value)}`, `• ${t('w_to')}: ${d($('#to').value)} (${t('dn', { n })})`, `• ${t('w_total')}: ${tot}`, '', `${t('w_client')}: ${name}`, `${t('w_tel')}: ${tel}`, t('w_ok')].join('\n');
+    window.open(`https://wa.me/${C.wa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  });
+}
+
+const KC = ['#c9962b', '#b8481f', '#1f6f78', '#8a3b5a'];
+function applyLang() {
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+  $('#lang').innerHTML = ['fr', 'en', 'ar'].map(l => `<button type="button" data-l="${l}" aria-pressed="${l === lang}">${l.toUpperCase()}</button>`).join('');
+  $('#stack').innerHTML = C.cars.map((c, i) => `
+    <article class="sc2 rv" style="--i:${i};--k:${KC[i % 4]}"><div><div class="no">${String(i + 1).padStart(2, '0')}</div><h3>${c.name}</h3>
+      <div class="tags"><span>${t('lab_' + c.lab)}</span><span>${t('seats', { n: c.seats })}</span></div>
+      <p class="pr">${c.price ? `${fmt(c.price)} ${t('cur')} <small>${t('per')}</small>` : t('demand')}</p>
+      <button class="btn" type="button" data-pick="${c.id}">${t('book')}</button></div>
+      <div class="frame"><img src="${c.img}" alt="${c.name}" loading="lazy"></div></article>`).join('');
+  $('#cinfo').innerHTML = `<div>📍 ${t('loc_p')} — <a target="_blank" rel="noopener" href="${C.map}">${t('map')}</a></div><div>📞 <a href="tel:+212630875860">+212 630 875 860</a></div><div>📸 <a target="_blank" rel="noopener" href="https://www.instagram.com/oms_cars/">@oms_cars</a></div>`;
+  fillSelects(); upd(); observe();
+}
+document.addEventListener('click', e => { const l = e.target.closest('[data-l]'); if (l) { lang = l.dataset.l; applyLang(); } });
+addEventListener('scroll', () => $('#top').classList.toggle('sc', scrollY > 30), { passive: true });
+let io;
+function observe() {
+  io = io || new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .08 });
+  document.querySelectorAll('.rv:not(.in)').forEach(el => io.observe(el));
+}
+bindForm(); applyLang();
+</script>
+</body>
+</html>
